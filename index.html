@@ -205,7 +205,7 @@
             },
             {
                 text: "Pandey, A., Raja, R., Estepp, J. H., & Ramkrishna, D. (2023). Leveraging mathematical modeling to analyze nonadherence for hydroxyurea therapy in sickle cell disease. CPT: Pharmacometrics & Systems Pharmacology, 12(6), 748-757.",
-                link: "https://doi.org/10.1002/psp4.12948"
+                link: "https://doi.org/10.1002/psp4.12945"
             },
             {
                 text: "Aboulmouna, L., Khanum, S., Heidari, M., Raja, R., Gupta, S., Maurya, M. R., Grama, A., Subramaniam, S., & Ramkrishna, D. (2023). Mathematical Modeling of Eicosanoid Metabolism in Macrophage Cells: Cybernetic Framework Combined with Novel Information-Theoretic Approaches. Processes, 11(3), 874.",
@@ -213,7 +213,7 @@
             },
             {
                 text: "Barnabas, V., Kashyap, A., Raja, R., & Dixit, N. M. (2022). The Extent of Antimicrobial Resistance Due to Efflux Pump Regulation. ACS Infectious Diseases, 8(11), 2374–2388.",
-                link: "https://doi.org/10.1021/acsinfecdis.2c00416"
+                link: "https://doi.org/10.1021/acsinfecdis.2c00460"
             },
             {
                 text: "Pandey, A., Estepp, J. H., Raja, R., Kang, G., & Ramkrishna, D. (2022). Mathematical modeling of Hydroxyurea therapy in individuals with sickle cell disease. Pharmaceutics, 14(5), 1065.",
@@ -225,7 +225,7 @@
             },
             {
                 text: "Raja, R., Aboulmouna, L., Khanum, S., Gupta, S., Maurya, M. R., Grama, A., Subramaniam, S., & Ramkrishna, D. (2020). Cybernetic modeling of biological processes in mammalian systems. Current Opinion in Chemical Engineering, 30, 120-127.",
-                link: "https://doi.org/10.1016/j.coche.2020.08.006"
+                link: "https://doi.org/10.1016/j.coche.2020.100660"
             },
             {
                 text: "Raja, R., Pareek, A., Newar, K., & Dixit, N. M. (2019). Mutational pathway maps and founder effects define the within-host spectrum of hepatitis C virus mutants resistant to drugs. PLoS Pathogens, 15(4), e1007701.",
@@ -241,7 +241,7 @@
             },
             {
                 text: "Raja, R., Baral, S., & Dixit, N. M. (2018). Interferon at the cellular, individual, and population level in hepatitis C virus infection: Its role in the interferon‐free treatment era. Immunological Reviews, 285(1), 55-71.",
-                link: "https://doi.org/10.1111/imr.12686"
+                link: "https://doi.org/10.1111/imr.12689"
             }
         ];
 
@@ -250,7 +250,19 @@
                 role: "Senior Scientist II",
                 org: "Vantage Research, Chennai",
                 period: "Oct 2026 – Present",
-                desc: "Promoted to Senior Scientist II (Oct 2026) and Senior Scientist I (Apr 2026) from Scientist II (Oct 2025). QSP project lead for rare diseases (Fabry & Pompe sBLA), immuno-oncology (NKCE, ADC PBPK), internal QC automation, and enterprise AI workflows."
+                desc: "Lead scientist managing multi-scale QSP modeling for Fabry disease utilizing Virtual Population (VPop) and Digital Twin frameworks. Overseeing internal SimBiology model QC automation initiatives and serving as senior technical advisor for Population PK/PD (NLME) modeling."
+            },
+            {
+                role: "Senior Scientist I",
+                org: "Vantage Research, Chennai",
+                period: "Apr 2026 – Oct 2026",
+                desc: "QSP Lead for Pompe disease, developing age-matched infant urine models to support an sBLA regulatory filing. Led NK Cell Engager (NKCE) mass-balance corrections, authored SimBioFitter Pro, and co-conducted company-wide AI workshops on LLM script automation."
+            },
+            {
+                role: "Scientist II",
+                org: "Vantage Research, Chennai",
+                period: "Oct 2025 – Apr 2026",
+                desc: "Genentech ADC PBPK project lead, building automated script-based SimBiology pipelines comprising thousands of ODEs. Expanded capabilities into IBD modeling, developed Gemini Gems for script generation, and contributed to internal tools."
             },
             {
                 role: "Planned Career & Paternity Break",
@@ -595,7 +607,7 @@
                             <div className="max-w-4xl mx-auto space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent dark:before:via-slate-700">
                                 {experience.map((job, index) => (
                                     <div key={index} className={`relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group`}>
-                                        <div className={`flex items-center justify-center w-10 h-10 rounded-full border-4 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors ${index === 0 ? 'bg-blue-600 border-blue-100 dark:border-blue-900 text-white' : (darkMode ? 'bg-slate-800 border-slate-900 text-slate-400' : 'bg-white border-white text-slate-400')}`}>
+                                        <div className={`flex items-center justify-center w-10 h-10 rounded-full border-4 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors ${index < 3 ? 'bg-blue-600 border-blue-100 dark:border-blue-900 text-white' : (darkMode ? 'bg-slate-800 border-slate-900 text-slate-400' : 'bg-white border-white text-slate-400')}`}>
                                             <Briefcase size={16} />
                                         </div>
                                         <div className={`w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-xl border shadow-sm hover:shadow-lg transition-all ${darkMode ? 'bg-slate-900 border-slate-700 hover:border-blue-500' : 'bg-white border-slate-200 hover:border-blue-400'}`}>
